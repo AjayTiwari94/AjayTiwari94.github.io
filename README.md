@@ -1,6 +1,6 @@
 # Ajay Tiwari - Portfolio
 
-Personal portfolio site for Ajay Tiwari, Data & Business Analyst.
+Personal portfolio site for Ajay Tiwari, Data Analyst | SQL, Python & BI.
 
 **Live site:** [ajay-tiwari94-portfolio.vercel.app](https://ajay-tiwari94-portfolio.vercel.app)
 
@@ -42,10 +42,14 @@ npx serve .
 ## Connect
 
 - Portfolio: [ajay-tiwari94-portfolio.vercel.app](https://ajay-tiwari94-portfolio.vercel.app)
-- LinkedIn: [ajay-tiwari-849725284](https://linkedin.com/in/ajay-tiwari-849725284)
+- LinkedIn: [ajaytiwari94](https://www.linkedin.com/in/ajaytiwari94)
 - GitHub: [@AjayTiwari94](https://github.com/AjayTiwari94)
 - Email: tiwariajay110125@gmail.com
 
 ## License
 
 See [LICENSE](./LICENSE) for details.
+
+## Resume
+
+The current resume is included as `AjayTiwari_DataAnalyst_Resume.pdf`.

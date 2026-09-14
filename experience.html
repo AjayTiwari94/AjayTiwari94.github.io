@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experience - Ajay Tiwari - Data & Business Analyst</title>
-    <meta name="description" content="Professional experience of Ajay Tiwari, including a Data Analysis & Model Evaluation internship at Ethara AI and prior technical internships.">
+    <title>Experience - Ajay Tiwari - Data Analyst | SQL, Python & BI</title>
+    <meta name="description" content="Technical skills of Ajay Tiwari: SQL, Python, Power BI, Tableau, Excel, and data analytics techniques including EDA, data cleaning, and feature engineering.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f59e0b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fbbf24%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%226%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M9%2019v-6a2%202%200%2000-2-2H5a2%202%200%2000-2%202v6a2%202%200%20002%202h2a2%202%200%20002-2zm0%200V9a2%202%200%20012-2h2a2%202%200%20012%202v10m-6%200a2%202%200%20002%202h2a2%202%200%20002-2m0%200V5a2%202%200%20012-2h2a2%202%200%20012%202v14a2%202%200%2001-2%202h-2a2%202%200%2001-2-2z%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,7 +154,7 @@
             transform: scale(1);
         }
         
-        .experience-card {
+        .skill-category {
             background: rgba(30, 41, 59, 0.6);
             border: 1px solid rgba(251, 191, 36, 0.1);
             border-radius: 16px;
@@ -164,7 +164,7 @@
             overflow: hidden;
         }
         
-        .experience-card::before {
+        .skill-category::before {
             content: '';
             position: absolute;
             top: 0;
@@ -175,21 +175,21 @@
             transition: left 0.5s ease;
         }
         
-        .experience-card:hover::before {
+        .skill-category:hover::before {
             left: 100%;
         }
         
-        .experience-card:hover {
+        .skill-category:hover {
             transform: translateY(-4px);
             border-color: rgba(251, 191, 36, 0.3);
             box-shadow: 0 15px 35px rgba(251, 191, 36, 0.1);
         }
         
-        .tech-tag {
+        .skill-item {
             background: rgba(251, 191, 36, 0.1);
             border: 1px solid rgba(251, 191, 36, 0.2);
             color: #fbbf24;
-            padding: 6px 12px;
+            padding: 8px 16px;
             border-radius: 20px;
             font-size: 0.875rem;
             font-weight: 500;
@@ -198,36 +198,21 @@
             margin: 4px;
         }
         
-        .tech-tag:hover {
+        .skill-item:hover {
             background: rgba(251, 191, 36, 0.2);
             border-color: rgba(251, 191, 36, 0.4);
             transform: translateY(-2px);
         }
         
-        .timeline-item {
-            position: relative;
-            padding-left: 2rem;
-        }
-        
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 12px;
-            height: 12px;
-            background: #fbbf24;
-            border-radius: 50%;
-            transform: translateX(-6px);
-        }
-        
-        .timeline-line {
-            position: absolute;
-            left: 0;
-            top: 12px;
-            width: 2px;
-            height: calc(100% - 12px);
-            background: linear-gradient(to bottom, #fbbf24, transparent);
+        .skill-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #f59e0b, #fbbf24);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
         }
         
         .fade-in {
@@ -253,39 +238,26 @@
             backdrop-filter: blur(20px);
         }
         
-        /* Achievement badges */
-        .achievement-badge {
-            display: inline-flex;
-            align-items: center;
-            background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(251, 191, 36, 0.08));
-            border: 1px solid rgba(251, 191, 36, 0.4);
-            border-radius: 16px;
-            padding: 10px 18px;
-            margin: 4px;
-            font-size: 0.875rem;
-            font-weight: 500;
-            color: #fbbf24;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(10px);
+        .progress-bar {
+            background: rgba(251, 191, 36, 0.1);
+            border-radius: 8px;
+            height: 8px;
+            overflow: hidden;
+            margin-top: 8px;
         }
         
-        .achievement-badge:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 8px 25px rgba(251, 191, 36, 0.25);
-            border-color: rgba(251, 191, 36, 0.6);
-            background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(251, 191, 36, 0.12));
-        }
-        
-        .achievement-icon {
-            width: 48px;
-            height: 48px;
+        .progress-fill {
             background: linear-gradient(135deg, #f59e0b, #fbbf24);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 16px;
+            height: 100%;
+            border-radius: 8px;
+            transition: width 1s ease;
         }
+		.feature-cards {
+		display: flex;
+		justify-content: center;
+		gap: 2rem;
+		}
+
     
         
         /* Ultra Premium Interactive UI */
@@ -527,7 +499,50 @@
             100% { transform: translateX(100vw); opacity: 0; }
         }
 
-    </style>
+    
+/* Experience timeline — visual addition only */
+.experience-timeline{position:relative;margin-left:22px;padding-left:62px}
+.experience-timeline::before{
+  content:"";position:absolute;left:0;top:18px;bottom:18px;width:2px;
+  background:linear-gradient(to bottom,rgba(251,191,36,.95),rgba(245,158,11,.35),rgba(251,191,36,.8));
+  transform-origin:top;animation:timelineGrow 1.4s ease-out both;
+  box-shadow:0 0 10px rgba(245,158,11,.18);
+}
+.experience-step{position:relative}
+.experience-node{
+  position:absolute;left:-84px;top:28px;width:44px;height:44px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#f59e0b,#fbbf24);
+  border:none;
+  box-shadow:none;
+  z-index:2;animation:timelineNodeIn .65s cubic-bezier(.2,.8,.2,1) both;
+  transition:transform .3s ease,box-shadow .3s ease,filter .3s ease;
+}
+.experience-node svg{width:20px;height:20px;color:#fff}
+.experience-step:nth-child(1) .experience-node{animation-delay:.35s}
+.experience-step:nth-child(2) .experience-node{animation-delay:.65s}
+.experience-step:nth-child(3) .experience-node{animation-delay:.95s}
+
+/* The milestone glows only when its corresponding experience card is hovered. */
+.experience-step:hover .experience-node{
+  transform:scale(1.1);
+  filter:brightness(1.08);
+  box-shadow:0 0 18px rgba(245,158,11,.65),0 0 38px rgba(245,158,11,.28);
+}
+.experience-step .glass-card{position:relative}
+.experience-step .glass-card::before{
+  content:"";position:absolute;left:-10px;top:44px;width:10px;height:1px;
+  background:rgba(251,191,36,.45);
+}
+@keyframes timelineGrow{from{transform:scaleY(0);opacity:.2}to{transform:scaleY(1);opacity:1}}
+@keyframes timelineNodeIn{0%{opacity:0;transform:scale(.35)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@media(max-width:768px){
+  .experience-timeline{margin-left:12px;padding-left:48px}
+  .experience-node{left:-71px;width:40px;height:40px}
+  .experience-step .glass-card::before{left:-9px;width:9px}
+}
+
+</style>
 </head>
 <body class="gradient-bg min-h-screen">
     <!-- Background Effects -->
@@ -541,7 +556,7 @@
         <div class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
                 <a href="index.html" class="flex items-center space-x-3 group">
-                    <div class="w-10 h-10 bg-gradient-to-br from-amber-500 to-yellow-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                    <div class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-400 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                         <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
                         </svg>
@@ -551,12 +566,13 @@
                 
                 <nav class="hidden md:flex space-x-2">
                     <a href="index.html" class="nav-link">Home</a>
+                    <a href="index.html#analysts-lens" class="nav-link">Analyst's Lens</a>
                     <a href="skills.html" class="nav-link">Skills</a>
                     <a href="experience.html" class="nav-link nav-active">Experience</a>
                     <a href="projects.html" class="nav-link">Projects</a>
                     <a href="education.html" class="nav-link">Education</a>
                     <a href="contact.html" class="nav-link">Contact</a>
-                    <a href="https://drive.google.com/file/d/1d_rcDM8P1AWyWvvnP6J7iq_OMRUnD00h/view?usp=drive_link" target="_blank" class="nav-link">Resume</a>
+                    <a href="https://drive.google.com/file/d/1pQb6Z3HBF0VXrCW78iX-VjNPKEkgkFGb/view?usp=sharing" target="_blank" class="nav-link">Resume</a>
                 </nav>
                 
                 <button id="mobile-menu-button" class="md:hidden text-slate-300 hover:text-white transition-colors">
@@ -568,7 +584,7 @@
             
             <div id="mobile-menu" class="hidden md:hidden mobile-menu mt-4 rounded-xl border border-slate-700/50">
                 <div class="py-2">
-                    <a href="index.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="index.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
@@ -576,23 +592,23 @@
                             Home
                         </span>
                     </a>
-                    <a href="skills.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="skills.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
                             </svg>
                             Skills
                         </span>
                     </a>
-                    <a href="experience.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300 nav-active">
+                    <a href="experience.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300 nav-active">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.605-9-1.65M8.671 15.194l.766-.766a2 2 0 01-1.023-.587l1.805-1.805a2 2 0 012.828 0l1.805 1.805a2 2 0 01-.587 1.023l-.766.766M12 15l3-9 3 9-3 9-3-9z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.608-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0V6a2 2 0 012 2v6a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h8z"></path>
                             </svg>
                             Experience
                         </span>
                     </a>
-                    <a href="projects.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="projects.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
@@ -600,17 +616,16 @@
                             Projects
                         </span>
                     </a>
-                    <a href="education.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="education.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path>
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
                             </svg>
                             Education
                         </span>
                     </a>
-                    <a href="contact.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="contact.html" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
@@ -618,7 +633,7 @@
                             Contact
                         </span>
                     </a>
-                    <a href="https://drive.google.com/file/d/1d_rcDM8P1AWyWvvnP6J7iq_OMRUnD00h/view?usp=drive_link" target="_blank" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-yellow-500/10 transition-all duration-300">
+                    <a href="https://drive.google.com/file/d/1pQb6Z3HBF0VXrCW78iX-VjNPKEkgkFGb/view?usp=sharing" target="_blank" class="block px-4 py-3 text-slate-300 hover:text-amber-400 hover:bg-gradient-to-r hover:from-amber-500/10 hover:to-amber-400/10 transition-all duration-300">
                         <span class="flex items-center">
                             <svg class="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
@@ -632,209 +647,102 @@
     </header>
 
     <main class="pt-20">
-        <!-- Hero Section -->
         <section class="py-16 px-6">
             <div class="container mx-auto text-center">
-                <div class="fade-in fade-in-delay-1">
-                    <h1 class="hero-title text-5xl md:text-6xl mb-6">
-                        Professional <span class="gradient-text">Experience</span>
-                    </h1>
-                </div>
-                
-                <div class="fade-in fade-in-delay-2">
-                    <p class="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed">
-                        My journey through internships and real-world projects has equipped me with 
-                        practical skills in data analysis, business reporting, and analytics tools.
-                    </p>
-                </div>
+                <div class="fade-in fade-in-delay-1"><h1 class="hero-title text-5xl md:text-6xl mb-6">
+                    Professional <span class="gradient-text">Experience</span>
+                </h1></div>
+                <div class="fade-in fade-in-delay-2"><p class="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed">
+                    A progression from hands-on data analysis and AI model evaluation to professional data and technology training at Accenture.
+                </p></div>
             </div>
         </section>
 
-        <!-- Experience Timeline -->
-        <section class="py-16 px-6">
-            <div class="container mx-auto">
-                <div class="max-w-4xl mx-auto relative">
-                    <!-- The Glowing Vertical Line -->
-                    <div class="absolute left-[19px] md:left-[27px] top-0 bottom-0 w-[2px] bg-gradient-to-b from-amber-500/80 via-amber-500/20 to-transparent"></div>
+        <section class="py-10 px-6">
+            <div class="container mx-auto max-w-5xl">
+                <div class="space-y-8">
 
-                    <!-- Post LLM-Training Intern -->
-                    <div class="relative pl-12 md:pl-20 mb-12 group fade-in">
-                        <div class="absolute left-0 md:left-2 top-8 w-10 h-10 rounded-full bg-slate-900 border-2 border-amber-500/50 flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-amber-500 group-hover:to-yellow-500 transition-colors duration-500 z-10 shadow-[0_0_15px_rgba(245,158,11,0.2)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.6)]">
-                            <svg class="w-4 h-4 text-amber-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                        </div>
-                        <div class="experience-card glass-card p-6 md:p-8 hover:-translate-y-2 transition-transform duration-400 border border-slate-700/50 hover:border-amber-500/50">
-                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                                <div>
-                                    <h3 class="text-2xl font-bold text-white mb-2">LLM Post-Training Intern (Data Analytics & Model Evaluation)</h3>
-                                    <p class="text-amber-400 font-semibold flex items-center gap-2">Ethara AI <span class="text-slate-500 text-sm font-normal">| Gurugram, India</span></p>
-                                </div>
-                                <div class="text-amber-500/80 font-mono text-sm mt-3 md:mt-0 px-4 py-1.5 bg-amber-500/10 rounded-full border border-amber-500/20 shadow-inner">02/2026 - 04/2026</div>
+                    <div class="experience-timeline"><div class="experience-step"><div class="experience-node"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><article class="glass-card p-8 fade-in fade-in-delay-3">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-6">
+                            <div>
+                                <h2 class="text-2xl font-bold text-white">Associate Software Engineer</h2>
+                                <p class="text-amber-400 font-semibold text-lg">Accenture</p>
                             </div>
-                            <div class="space-y-4">
-                                <p class="text-slate-300 leading-relaxed font-medium">Evaluating and optimizing LLM performance across various generative AI and reasoning pipelines.</p>
-                                <div class="space-y-3">
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-amber-400 rounded-full mt-2.5 flex-shrink-0 shadow-[0_0_8px_rgba(245,158,11,0.8)]"></div>
-                                        <p class="text-slate-300 text-sm leading-relaxed">Analyzed performance data across <strong>3 LLM-based projects</strong> (question-solving, text-to-image generation, and prompt evaluation) against curated structured datasets.</p>
-                                    </div>
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-amber-400 rounded-full mt-2.5 flex-shrink-0 shadow-[0_0_8px_rgba(245,158,11,0.8)]"></div>
-                                        <p class="text-slate-300 text-sm leading-relaxed">Processed and evaluated <strong>300+ model responses</strong> from seen and unseen datasets, capturing reasoning gaps and output inconsistencies.</p>
-                                    </div>
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-amber-400 rounded-full mt-2.5 flex-shrink-0 shadow-[0_0_8px_rgba(245,158,11,0.8)]"></div>
-                                        <p class="text-slate-300 text-sm leading-relaxed">Validated system performance by analyzing response quality for <strong>200+ JEE Advanced-level</strong> problem-solving outputs.</p>
-                                    </div>
-                                </div>
-                                <div class="mt-6 flex flex-wrap gap-2">
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">LLM Evaluation</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Generative AI</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Prompt Engineering</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Data Analysis</span>
-                                </div>
+                            <div class="text-left md:text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-sm">Jul 2026 - Present</span>
+                                <p class="text-slate-500 text-sm mt-2">Ahmedabad, Gujarat, India</p>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- Cloud Computing Intern -->
-                    <div class="relative pl-12 md:pl-20 mb-12 group fade-in">
-                        <div class="absolute left-0 md:left-2 top-8 w-10 h-10 rounded-full bg-slate-900 border-2 border-slate-600/50 flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-amber-500 group-hover:to-yellow-500 transition-colors duration-500 z-10 shadow-[0_0_10px_rgba(0,0,0,0.5)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.6)] group-hover:border-amber-500/50">
-                            <svg class="w-4 h-4 text-slate-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                        <p class="text-slate-300 leading-relaxed mb-5">
+                            Professional learning and technical training in SQL, data visualization, Data & AI, and Databricks through hands-on exercises and technical assessments.
+                        </p>
+                        <ul class="space-y-3 text-slate-300">
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Built hands-on experience with <strong>SQL, data visualization, and Databricks</strong> using real-world datasets and data-processing exercises.</span></li>
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Applied data-processing and analysis concepts through structured professional learning and technical assessments.</span></li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-6">
+                            <span class="tech-tag">SQL</span><span class="tech-tag">Data Visualization</span><span class="tech-tag">Databricks</span><span class="tech-tag">Data & AI</span>
                         </div>
-                        <div class="experience-card glass-card p-6 md:p-8 hover:-translate-y-2 transition-transform duration-400 border border-slate-700/50 hover:border-amber-500/50">
-                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                                <div>
-                                    <h3 class="text-2xl font-bold text-white mb-2">Cloud Computing Intern</h3>
-                                    <p class="text-amber-400 font-semibold gap-2">Dev Skill Hub</p>
-                                </div>
-                                <div class="text-slate-400 font-mono text-sm mt-3 md:mt-0 px-4 py-1.5 bg-slate-800/50 rounded-full border border-slate-700">06/2024 - 08/2024</div>
+                    </article></div><div class="experience-step"><div class="experience-node"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M9.75 3.5h4.5M12 2v3M5.5 7.5l2.1 2.1M18.5 7.5l-2.1 2.1M4 13h3m10 0h3M7.2 19.8l2.1-2.1m7.5 2.1l-2.1-2.1"/></svg></div><article class="glass-card p-8 fade-in fade-in-delay-4">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-6">
+                            <div>
+                                <h2 class="text-2xl font-bold text-white">LLM Post-Training Intern (Data Analytics and Model Evaluation)</h2>
+                                <p class="text-amber-400 font-semibold text-lg">Ethara AI</p>
                             </div>
-                            <div class="space-y-4">
-                                <p class="text-slate-300 leading-relaxed font-medium">Gained hands-on experience with AWS cloud services, focusing on scalable infrastructure and secure data management.</p>
-                                <div class="space-y-3">
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2.5 flex-shrink-0 group-hover:bg-amber-400 transition-colors"></div>
-                                        <p class="text-slate-400 group-hover:text-slate-300 transition-colors text-sm leading-relaxed">Processed and managed backend data using AWS S3 for storage and RDS for relational DBs.</p>
-                                    </div>
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2.5 flex-shrink-0 group-hover:bg-amber-400 transition-colors"></div>
-                                        <p class="text-slate-400 group-hover:text-slate-300 transition-colors text-sm leading-relaxed">Deployed applications on EC2 instances, configuring security groups and IAM roles for least privilege access.</p>
-                                    </div>
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2.5 flex-shrink-0 group-hover:bg-amber-400 transition-colors"></div>
-                                        <p class="text-slate-400 group-hover:text-slate-300 transition-colors text-sm leading-relaxed">Explored serverless architecture using AWS Lambda and encrypted sensitive data.</p>
-                                    </div>
-                                </div>
-                                <div class="mt-6 flex flex-wrap gap-2">
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">AWS EC2 & S3</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">AWS RDS</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">AWS Lambda</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Cloud Security</span>
-                                </div>
+                            <div class="text-left md:text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-sm">Feb 2026 - Apr 2026</span>
+                                <p class="text-slate-500 text-sm mt-2">Gurugram, India</p>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- Full Stack Developer Intern -->
-                    <div class="relative pl-12 md:pl-20 mb-12 group fade-in">
-                        <div class="absolute left-0 md:left-2 top-8 w-10 h-10 rounded-full bg-slate-900 border-2 border-slate-600/50 flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-amber-500 group-hover:to-yellow-500 transition-colors duration-500 z-10 shadow-[0_0_10px_rgba(0,0,0,0.5)] group-hover:shadow-[0_0_30px_rgba(245,158,11,0.6)] group-hover:border-amber-500/50">
-                            <svg class="w-4 h-4 text-slate-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        <p class="text-slate-300 leading-relaxed mb-5">
+                            Worked on data validation, output evaluation, failure-pattern analysis, and iterative model improvement as part of a post-training workflow.
+                        </p>
+                        <ul class="space-y-3 text-slate-300">
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Evaluated <strong>300+ model outputs</strong> across accuracy, instruction following, verbosity, and overall quality to identify failure patterns and support model improvement.</span></li>
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Improved model performance to <strong>95%+ accuracy</strong> through training-data validation and testing across known and unseen datasets.</span></li>
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Improved model effectiveness from <strong>40% to 72%</strong> through comparative evaluation and failure-pattern analysis across multiple project types.</span></li>
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Scaled daily evaluation output from <strong>20 to 50 tasks</strong>, supporting faster iteration cycles.</span></li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-6">
+                            <span class="tech-tag">Data Analysis</span><span class="tech-tag">Model Evaluation</span><span class="tech-tag">Python</span><span class="tech-tag">Quality Analysis</span>
                         </div>
-                        <div class="experience-card glass-card p-6 md:p-8 hover:-translate-y-2 transition-transform duration-400 border border-slate-700/50 hover:border-amber-500/50">
-                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                                <div>
-                                    <h3 class="text-2xl font-bold text-white mb-2">Full Stack Developer Intern</h3>
-                                    <p class="text-amber-400 font-semibold gap-2">PRUTOR IITK</p>
-                                </div>
-                                <div class="text-slate-400 font-mono text-sm mt-3 md:mt-0 px-4 py-1.5 bg-slate-800/50 rounded-full border border-slate-700">07/2023 - 09/2023</div>
+                    </article></div><div class="experience-step"><div class="experience-node"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M4 19.5V9.5a2 2 0 012-2h5v12H6a2 2 0 01-2-2zm16 0V9.5a2 2 0 00-2-2h-5v12h5a2 2 0 002-2zM12 7.5V20"/></svg></div><article class="glass-card p-8 fade-in fade-in-delay-5">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-6">
+                            <div>
+                                <h2 class="text-2xl font-bold text-white">Data Analyst Intern</h2>
+                                <p class="text-amber-400 font-semibold text-lg">UnicornPost</p>
                             </div>
-                            <div class="space-y-4">
-                                <p class="text-slate-300 leading-relaxed font-medium">Developed a comprehensive Gym Management System from concept to deployment.</p>
-                                <div class="space-y-3">
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2.5 flex-shrink-0 group-hover:bg-amber-400 transition-colors"></div>
-                                        <p class="text-slate-400 group-hover:text-slate-300 transition-colors text-sm leading-relaxed">Designed and implemented the complete backend data flow and built a user-friendly UI with fully functional CRUD operations.</p>
-                                    </div>
-                                    <div class="flex items-start space-x-3">
-                                        <div class="w-1.5 h-1.5 bg-slate-500 rounded-full mt-2.5 flex-shrink-0 group-hover:bg-amber-400 transition-colors"></div>
-                                        <p class="text-slate-400 group-hover:text-slate-300 transition-colors text-sm leading-relaxed">Worked with both SQL (MySQL) and NoSQL (MongoDB) databases for effective cross-platform data management.</p>
-                                    </div>
-                                </div>
-                                <div class="mt-6 flex flex-wrap gap-2">
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">MySQL</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">MongoDB</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Full Stack</span>
-                                    <span class="tech-tag hover:border-amber-500/50 hover:text-amber-400 transition-colors cursor-default">Agile DevOps</span>
-                                </div>
+                            <div class="text-left md:text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-sm">Nov 2023 - Apr 2024</span>
+                                <p class="text-slate-500 text-sm mt-2">Noida, India</p>
                             </div>
                         </div>
-                    </div>
+                        <p class="text-slate-300 leading-relaxed mb-5">
+                            Analyzed operational data to identify delivery bottlenecks and support reporting across order workflows.
+                        </p>
+                        <ul class="space-y-3 text-slate-300">
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Analyzed <strong>5,000+ orders</strong> across delivery timelines, costs, and operational issues using MySQL, Python, Excel, and Power BI.</span></li>
+                            <li class="flex gap-3"><span class="text-amber-400">•</span><span>Built KPI dashboards and automated analysis workflows, contributing to a <strong>20% improvement</strong> in the delivery/order workflow.</span></li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-6">
+                            <span class="tech-tag">MySQL</span><span class="tech-tag">Python</span><span class="tech-tag">Power BI</span><span class="tech-tag">Excel</span>
+                        </div>
+                    </article></div></div>
 
                 </div>
             </div>
         </section>
 
-        <!-- Key Achievements -->
         <section class="py-16 px-6">
-            <div class="container mx-auto">
-                <div class="text-center mb-12">
-                    <h2 class="section-title text-4xl md:text-5xl mb-6 gradient-text">Key Achievements</h2>
-                    <p class="text-lg text-slate-400 max-w-2xl mx-auto">
-                        Highlights from my professional journey that demonstrate my technical capabilities and growth
-                    </p>
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-10">
+                    <h2 class="section-title text-4xl mb-4 gradient-text">What I Bring</h2>
+                    <p class="text-slate-400 max-w-2xl mx-auto">Practical strengths built across analytics, model evaluation, and business reporting.</p>
                 </div>
-                
-                <div class="grid md:grid-cols-3 gap-8">
-                    <div class="experience-card text-center">
-                        <div class="achievement-icon mx-auto">
-                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-4">SQL Data Analysis</h3>
-                        <p class="text-slate-400 mb-6">
-                            Cleaned, validated, and analyzed datasets ranging from 8K to 55K+ rows using MySQL, uncovering fraud patterns, layoff trends, and churn drivers through complex queries and window functions.
-                        </p>
-                        <div class="flex flex-wrap gap-2 justify-center">
-                            <span class="tech-tag">MySQL</span>
-                            <span class="tech-tag">Window Functions</span>
-                            <span class="tech-tag">EDA</span>
-                        </div>
-                    </div>
-                    
-                    <div class="experience-card text-center">
-                        <div class="achievement-icon mx-auto">
-                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-4">Python and Feature Engineering</h3>
-                        <p class="text-slate-400 mb-6">
-                            Built data pipelines and engineered features using Pandas to segment customers, detect fraud risk, and surface behavioral patterns across multi-million record financial datasets.
-                        </p>
-                        <div class="flex flex-wrap gap-2 justify-center">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Pandas</span>
-                            <span class="tech-tag">Feature Engineering</span>
-                        </div>
-                    </div>
-                    
-                    <div class="experience-card text-center">
-                        <div class="achievement-icon mx-auto">
-                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-4">Data Visualization and Dashboarding</h3>
-                        <p class="text-slate-400 mb-6">
-                            Designed interactive Power BI dashboards with KPIs, drill-down slicers, and business-ready charts to communicate findings across $8.97bn+ in transaction data to non-technical audiences.
-                        </p>
-                        <div class="flex flex-wrap gap-2 justify-center">
-                            <span class="tech-tag">Power BI</span>
-                            <span class="tech-tag">Dashboarding</span>
-                            <span class="tech-tag">Storytelling</span>
-                        </div>
-                    </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-card p-6"><h3 class="text-xl font-semibold text-white mb-3">Data Analysis</h3><p class="text-slate-400">SQL and Python analysis across datasets ranging from operational orders to 55,554 financial transactions.</p></div>
+                    <div class="glass-card p-6"><h3 class="text-xl font-semibold text-white mb-3">Data Visualization</h3><p class="text-slate-400">Power BI, Tableau, Excel, and Python visualization for communicating patterns and business findings.</p></div>
+                    <div class="glass-card p-6"><h3 class="text-xl font-semibold text-white mb-3">Quality & Evaluation</h3><p class="text-slate-400">Structured validation, output evaluation, failure analysis, and clear documentation of findings.</p></div>
                 </div>
             </div>
         </section>
@@ -845,7 +753,7 @@
         <div class="container mx-auto px-6 py-4">
             <div class="text-center">
                 <h3 class="text-xl font-bold name-animate mb-2">Ajay Tiwari</h3>
-                <p class="text-slate-400 mb-4">Data & Business Analyst</p>
+                <p class="text-slate-400 mb-4">Data Analyst | SQL, Python & BI</p>
                 
                 <div class="flex justify-center space-x-6 mb-4">
                     <a href="https://github.com/AjayTiwari94" target="_blank" class="text-slate-400 hover:text-white transition-colors">
@@ -853,7 +761,7 @@
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                         </svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/ajay-tiwari-849725284" target="_blank" class="text-slate-400 hover:text-white transition-colors">
+                    <a href="https://www.linkedin.com/in/ajaytiwari94/" target="_blank" class="text-slate-400 hover:text-white transition-colors">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
