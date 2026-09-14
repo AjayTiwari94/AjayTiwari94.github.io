@@ -52,4 +52,4 @@ See [LICENSE](./LICENSE) for details.
 
 ## Resume
 
-The current resume is included as `AjayTiwari_DataAnalyst_Resume.pdf`.
+The current resume is included as `AjayTiwari_Data Analyst_Resume.pdf`.
